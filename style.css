@@ -72,6 +72,12 @@ body { font-family: system-ui, sans-serif; margin: 20px 0; padding: 0 25px; }
   display: block;
 }
 
+.card img.contain {
+  object-fit: contain;
+  padding: 12px;
+  background: #f4f7f8;
+}
+
 .card-body { padding: 14px 16px 16px; }
 .card-body h3 { margin: 0 0 6px; font-size: 1.1rem; }
 .card-body p { margin: 0 0 10px; color: #5b6672; font-size: 0.95rem; }
